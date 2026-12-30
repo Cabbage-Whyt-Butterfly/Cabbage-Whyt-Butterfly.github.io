@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cabbage Whyt Butterfly</title>
+<meta name="description" content="Cabbage Whyt Butterfly is an independent mobile game studio based in South Korea.">
+<style>
+  :root { --leaf:#dfe8c8; --deep:#26402b; --wing:#fffdf2; --ink:#1c2a1f; --vein:#a9bd86; }
+  * { box-sizing:border-box; margin:0; }
+  body { background:var(--leaf); color:var(--ink); line-height:1.65; word-break:keep-all;
+         font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif; }
+  header, main, footer { width:min(960px, 100% - 40px); margin-inline:auto; }
+  header { display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:center; padding:72px 0 64px; }
+  h1 { font-family:Georgia,"Times New Roman",serif; font-weight:400; color:var(--deep);
+       font-size:clamp(2.6rem, 7vw, 4.6rem); line-height:1; letter-spacing:-.02em; }
+  header p { margin-top:24px; max-width:30ch; font-size:1.1rem; }
+  svg { width:100%; height:auto; display:block; }
+  section { border-top:1px solid var(--vein); padding:36px 0; display:grid; grid-template-columns:1fr 2fr; gap:24px; }
+  h2 { font-size:1rem; font-weight:600; color:var(--deep); }
+  h3 { font-family:Georgia,serif; font-weight:400; font-size:2rem; line-height:1.2; color:var(--deep); }
+  .en { color:#4a5c46; }
+  footer { border-top:1px solid var(--vein); padding:24px 0 48px; font-size:.9rem; }
+  @media (max-width:680px) {
+    header { grid-template-columns:1fr; padding:40px 0; gap:24px; }
+    header svg { order:-1; max-width:300px; }
+    section { grid-template-columns:1fr; gap:8px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Cabbage Whyt Butterfly</h1>
+    <p>모바일 게임을 만드는 한국의 1인 개발 스튜디오입니다.</p>
+  </div>
+  <svg viewBox="0 0 400 320" role="img" aria-label="배추흰나비 로고">
+    <defs>
+      <g id="half">
+        <path d="M204 168 C228 88 300 34 372 40 C384 92 350 160 208 180 Z" fill="#fffdf2"/>
+        <path d="M322 48 C340 41 358 39 372 40 C376 60 373 82 362 102 C356 80 342 60 322 48 Z" fill="#26402b"/>
+        <circle cx="298" cy="112" r="10" fill="#26402b"/>
+        <path d="M206 182 C280 172 338 196 326 246 C314 290 236 290 205 204 Z" fill="#fffdf2"/>
+        <path d="M208 176 C250 150 290 110 318 72 M208 190 C244 204 272 226 290 254" fill="none" stroke="#a9bd86" stroke-width="2"/>
+        <path d="M202 136 C208 106 222 84 240 72" fill="none" stroke="#26402b" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="241" cy="71" r="4.5" fill="#26402b"/>
+      </g>
+    </defs>
+    <use href="#half"/>
+    <use href="#half" transform="translate(400 0) scale(-1 1)"/>
+    <ellipse cx="200" cy="184" rx="8" ry="52" fill="#26402b"/>
+  </svg>
+</header>
+<main>
+  <section>
+    <h2>게임</h2>
+    <div>
+      <h3>GemShot</h3>
+      <p>모바일 게임, 개발 중</p>
+      <p class="en" lang="en">Mobile game, in development</p>
+    </div>
+  </section>
+  <section>
+    <h2>소개</h2>
+    <div>
+      <p>Cabbage Whyt Butterfly는 모바일 게임을 기획하고 개발하고 서비스합니다.</p>
+      <p class="en" lang="en">Cabbage Whyt Butterfly is an independent studio in South Korea that designs, develops and publishes mobile games.</p>
+    </div>
+  </section>
+  <!-- CONTACT -->
+</main>
+<footer>© 2026 Cabbage Whyt Butterfly</footer>
+</body>
+</html>
